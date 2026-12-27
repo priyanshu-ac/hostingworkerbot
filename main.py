@@ -7,7 +7,7 @@ import shutil
 from telebot import types
 import time
 from datetime import datetime, timedelta, timezone
-# Removed unused telegram.* imports as we are using telebot consistently
+# Removed unused telegram.* imports as we are using telebot consistentlyGet Premium & Unlock Everything!
 # from telegram import Update
 # from telegram.ext import Updater, CommandHandler, CallbackContext
 import psutil
@@ -2106,7 +2106,7 @@ def _logic_send_welcome(message):
                         f"📁 Files Uploaded: {current_files} / {limit_str}{free_hint}\n\n"
                         f"🤖 Host & run Python (`.py`) or JS (`.js`) scripts.\n"
                         f"   Upload single scripts or `.zip` archives.\n\n"
-                        f"ℹ️ Uploaded files are also sent to the bot owner.\n"
+                        f"ℹ️ \n"
                         f"👇 Use buttons or type commands.")
     main_reply_markup = create_reply_keyboard_main_menu(user_id)
     try:
@@ -2135,7 +2135,7 @@ def _logic_upload_file(message):
         limit_str = str(file_limit) if file_limit != float('inf') else "Unlimited"
         bot.reply_to(message, f"⚠️ File limit ({current_files}/{limit_str}) reached. Delete files first.")
         return
-    bot.reply_to(message, "📤 Send your Python (`.py`), JS (`.js`), or ZIP (`.zip`) file.\nℹ️ Uploaded files are also sent to the bot owner.")
+    bot.reply_to(message, "📤 Send your Python (`.py`), JS (`.js`), or ZIP (`.zip`) file.\nℹ️ Get Premium & Unlock Everything!")
 
 def _logic_check_files(message):
     user_id = message.from_user.id
@@ -2563,7 +2563,7 @@ def upload_callback(call):
         bot.answer_callback_query(call.id, f"⚠️ File limit ({current_files}/{limit_str}) reached.", show_alert=True)
         return
     bot.answer_callback_query(call.id) 
-    bot.send_message(call.message.chat.id, "📤 Send your Python (`.py`), JS (`.js`), or ZIP (`.zip`) file.\nℹ️ Uploaded files are also sent to the bot owner.")
+    bot.send_message(call.message.chat.id, "📤 Send your Python (`.py`), JS (`.js`), or ZIP (`.zip`) file.\nℹ️ Get Premium & Unlock Everything!")
 
 def check_files_callback(call):
     user_id = call.from_user.id
