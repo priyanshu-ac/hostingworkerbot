@@ -97,7 +97,7 @@ if not TOKEN:
     sys.exit('❌ Set BOT_TOKEN in the .env file (see env.example).')
 OWNER_ID = 6506909666
 ADMIN_ID = 6506909666
-YOUR_USERNAME = '@priyanshu_ac'
+YOUR_USERNAME = '@zcownerbot'
 UPDATE_CHANNEL = 'https://t.me/zerocodeyt'  # force join; '' = none
 
 # Folder setup - using absolute paths
